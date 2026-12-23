@@ -1,0 +1,12 @@
+name: Sandscale
+url: https://sandscale.dev/holiday
+section: christmas
+category: AI tools
+discount: 25% off Pro & Team monthly for 3 months, plus 3x hours
+code: XMAS25
+starts: 2026-12-22
+ends: 2027-01-05
+description: Isolated Firecracker microVM cloud sandboxes for AI coding agents such as Claude Code and Codex, running builds and tests off your laptop
+image:
+logo:
+relation: I built it
